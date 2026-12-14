@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Rohan Neupane
 
-<!--
-**rohannp02y/rohannp02y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BSc Artificial Intelligence student at Johannes Kepler University Linz (JKU)**, based in Vienna, Austria.
+I'm looking for a **part-time working-student role (15–20 h/week)** in AI, data, or software in Vienna / Linz or hybrid.
 
-Here are some ideas to get you started:
+- Currently studying: programming, machine learning, data structures & algorithms, mathematics for AI, data analysis, software engineering
+- Experience: Machine Learning Intern at Neuralyug (Oct 2024 – Mar 2026) — recommendation systems, predictive maintenance, NLP chatbot work
+- Currently learning: SQL, Docker, FastAPI, and German (A2, working towards B1)
+- Languages: Nepali (native) · English (B2–C1) · German (A2)
+- LinkedIn: https://www.linkedin.com/in/rohan-neupane
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+Python · PyTorch · TensorFlow · scikit-learn · pandas · NumPy · Matplotlib · Seaborn
+
+## Featured projects
+- **CNN Plant Disease Prediction** — deep CNN image classification of plant diseases from leaf images, with data augmentation
+- **Credit Card Fraud Detection** — imbalanced classification pipeline with SMOTE, evaluated with precision–recall and ROC-AUC
+- **Nepali Imposter Party Game** — built and deployed a Nepali version of the Imposter party game with 12+ original word packs: https://nepaliimposter.vercel.app/
