@@ -14,5 +14,5 @@ Python · PyTorch · TensorFlow · scikit-learn · pandas · NumPy · Matplotlib
 
 ## Featured projects
 - **CNN Plant Disease Prediction** — deep CNN image classification of plant diseases from leaf images, with data augmentation
-- **Credit Card Fraud Detection** — imbalanced classification pipeline with SMOTE, evaluated with precision–recall and ROC-AUC
+- **Credit-card fraud detection** — imbalanced classification with undersampling and Logistic Regression (Python, scikit-learn, pandas)
 - **Nepali Imposter Party Game** — built and deployed a Nepali version of the Imposter party game with 12+ original word packs: https://nepaliimposter.vercel.app/
